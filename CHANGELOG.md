@@ -1,3 +1,10 @@
+## [5.4.19](https://github.com/podium-lib/client/compare/v5.4.18...v5.4.19) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** update dependency undici to v6.29.2 ([#527](https://github.com/podium-lib/client/issues/527)) ([37acdae](https://github.com/podium-lib/client/commit/37acdaedd0a422ed36c71658ca8d6c9fef9b5599))
+
 ## [5.4.18](https://github.com/podium-lib/client/compare/v5.4.17...v5.4.18) (2026-10-15)
 
 

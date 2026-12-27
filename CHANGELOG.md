@@ -1,3 +1,10 @@
+## [5.4.20](https://github.com/podium-lib/client/compare/v5.4.19...v5.4.20) (2026-12-27)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @podium/schemas to v5.2.2 ([#528](https://github.com/podium-lib/client/issues/528)) ([104744b](https://github.com/podium-lib/client/commit/104744bf07d3a306b67c225db12311ebd4d9d478))
+
 ## [5.4.19](https://github.com/podium-lib/client/compare/v5.4.18...v5.4.19) (2026-12-04)
 
 
